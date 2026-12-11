@@ -1,0 +1,2972 @@
+{
+ "series": [
+  {
+   "id": "diverse",
+   "title": "دروس متنوعة",
+   "desc": "متنوع",
+   "book": "",
+   "lessons": [
+    {
+     "id": "diverse-1",
+     "n": 1,
+     "title": "كلكم راعٍ",
+     "e": {
+      "t": "youtube",
+      "id": "ewVH3QHPSCI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=ewVH3QHPSCI"
+      }
+     ]
+    },
+    {
+     "id": "diverse-2",
+     "n": 2,
+     "title": "الصخرة",
+     "e": {
+      "t": "youtube",
+      "id": "yYOuiBaNMrQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=yYOuiBaNMrQ"
+      }
+     ]
+    },
+    {
+     "id": "diverse-3",
+     "n": 3,
+     "title": "الغربلة",
+     "e": {
+      "t": "youtube",
+      "id": "zpyyPw54i4E"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=zpyyPw54i4E"
+      }
+     ]
+    },
+    {
+     "id": "diverse-4",
+     "n": 4,
+     "title": "عوامل الثبات بعد رمضان",
+     "e": {
+      "t": "youtube",
+      "id": "xe79cZBHW_M"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=xe79cZBHW_M"
+      }
+     ]
+    },
+    {
+     "id": "diverse-5",
+     "n": 5,
+     "title": "أيها المدثر...قُم",
+     "e": {
+      "t": "youtube",
+      "id": "0BF11vEUxdk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=0BF11vEUxdk"
+      }
+     ]
+    },
+    {
+     "id": "diverse-6",
+     "n": 6,
+     "title": "رمضان بلا أفيال",
+     "e": {
+      "t": "youtube",
+      "id": "EPMoIeh1STM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=EPMoIeh1STM"
+      }
+     ]
+    },
+    {
+     "id": "diverse-7",
+     "n": 7,
+     "title": "التهجير في القرآن",
+     "e": {
+      "t": "youtube",
+      "id": "_WRwz0qNuQs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=_WRwz0qNuQs"
+      }
+     ]
+    },
+    {
+     "id": "diverse-8",
+     "n": 8,
+     "title": "الأشهر الحُرم و قضية الاختيار",
+     "e": {
+      "t": "youtube",
+      "id": "p9JHt35QTT4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=p9JHt35QTT4"
+      }
+     ]
+    },
+    {
+     "id": "diverse-9",
+     "n": 9,
+     "title": "سوريا فرحٌ و قلق",
+     "e": {
+      "t": "youtube",
+      "id": "10R0F7NdXNI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=10R0F7NdXNI"
+      }
+     ]
+    },
+    {
+     "id": "diverse-10",
+     "n": 10,
+     "title": "سورة العصر",
+     "e": {
+      "t": "youtube",
+      "id": "6a1m34yYit8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=6a1m34yYit8"
+      }
+     ]
+    },
+    {
+     "id": "diverse-11",
+     "n": 11,
+     "title": "وقفات مع سورة القدر",
+     "e": {
+      "t": "youtube",
+      "id": "bJK-MarSZyE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=bJK-MarSZyE"
+      }
+     ]
+    },
+    {
+     "id": "diverse-12",
+     "n": 12,
+     "title": "العمل بالحديث الضعيف و فضل ليلة النصف من شعبان",
+     "e": {
+      "t": "youtube",
+      "id": "K4wjVT-rGyg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=K4wjVT-rGyg"
+      }
+     ]
+    },
+    {
+     "id": "diverse-13",
+     "n": 13,
+     "title": "كفّوا أيديكم و أقيموا الصلاة",
+     "e": {
+      "t": "youtube",
+      "id": "V5XnSYdiBx8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=V5XnSYdiBx8"
+      }
+     ]
+    },
+    {
+     "id": "diverse-14",
+     "n": 14,
+     "title": "ربح البيع 🔻",
+     "e": {
+      "t": "youtube",
+      "id": "toE_thTk8B0"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=toE_thTk8B0"
+      }
+     ]
+    },
+    {
+     "id": "diverse-15",
+     "n": 15,
+     "title": "زلزال",
+     "e": {
+      "t": "youtube",
+      "id": "wz74qYEclyA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=wz74qYEclyA"
+      }
+     ]
+    },
+    {
+     "id": "diverse-16",
+     "n": 16,
+     "title": "عرفة",
+     "e": {
+      "t": "youtube",
+      "id": "SLDrTxFA_98"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=SLDrTxFA_98"
+      }
+     ]
+    },
+    {
+     "id": "diverse-17",
+     "n": 17,
+     "title": "و فديناه | قصة الذبيح",
+     "e": {
+      "t": "youtube",
+      "id": "J2MUf743_qI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=J2MUf743_qI"
+      }
+     ]
+    },
+    {
+     "id": "diverse-18",
+     "n": 18,
+     "title": "إني مهاجر",
+     "e": {
+      "t": "youtube",
+      "id": "UGhyuKbIgG4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=UGhyuKbIgG4"
+      }
+     ]
+    },
+    {
+     "id": "diverse-19",
+     "n": 19,
+     "title": "قصة قارون",
+     "e": {
+      "t": "youtube",
+      "id": "k_ZhbLUF98A"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=k_ZhbLUF98A"
+      }
+     ]
+    },
+    {
+     "id": "diverse-20",
+     "n": 20,
+     "title": "عاشوراء - تغيير المفاهيم",
+     "e": {
+      "t": "youtube",
+      "id": "mJIsBSiwl5w"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=mJIsBSiwl5w"
+      }
+     ]
+    },
+    {
+     "id": "diverse-21",
+     "n": 21,
+     "title": "عقلٌ سليم | كيف نفكر وقت الأزمات؟",
+     "e": {
+      "t": "youtube",
+      "id": "dATujS_41YU"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=dATujS_41YU"
+      }
+     ]
+    },
+    {
+     "id": "diverse-22",
+     "n": 22,
+     "title": "ما أجهلك !",
+     "e": {
+      "t": "youtube",
+      "id": "hIok9sT3Zck"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=hIok9sT3Zck"
+      }
+     ]
+    },
+    {
+     "id": "diverse-23",
+     "n": 23,
+     "title": "إني أحبها | تأملات في سورة الإخلاص",
+     "e": {
+      "t": "youtube",
+      "id": "jw_xri2wuWo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=jw_xri2wuWo"
+      }
+     ]
+    },
+    {
+     "id": "diverse-24",
+     "n": 24,
+     "title": "المولد بين مفتون و محجوب",
+     "e": {
+      "t": "youtube",
+      "id": "-I8_F4v1xhY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=-I8_F4v1xhY"
+      }
+     ]
+    },
+    {
+     "id": "diverse-25",
+     "n": 25,
+     "title": "حديثان",
+     "e": {
+      "t": "youtube",
+      "id": "s6wq5Rz3qzM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=s6wq5Rz3qzM"
+      }
+     ]
+    },
+    {
+     "id": "diverse-26",
+     "n": 26,
+     "title": "قصة نملة",
+     "e": {
+      "t": "youtube",
+      "id": "PfaLkwlYJOg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=PfaLkwlYJOg"
+      }
+     ]
+    },
+    {
+     "id": "diverse-27",
+     "n": 27,
+     "title": "مناسك العمرة و أسرارها",
+     "e": {
+      "t": "youtube",
+      "id": "7HzX1-JQ4KM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=7HzX1-JQ4KM"
+      }
+     ]
+    },
+    {
+     "id": "diverse-28",
+     "n": 28,
+     "title": "قصة أمجد سمير | فهدى",
+     "e": {
+      "t": "youtube",
+      "id": "9x5gnPE8gLc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=9x5gnPE8gLc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-29",
+     "n": 29,
+     "title": "قلب دراسي | نصائح للطلاب قبل الدراسة",
+     "e": {
+      "t": "youtube",
+      "id": "j0e9wiLo8S8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=j0e9wiLo8S8"
+      }
+     ]
+    },
+    {
+     "id": "diverse-30",
+     "n": 30,
+     "title": "أويس القرني",
+     "e": {
+      "t": "youtube",
+      "id": "CUIjs7uzOBs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=CUIjs7uzOBs"
+      }
+     ]
+    },
+    {
+     "id": "diverse-31",
+     "n": 31,
+     "title": "يونس عليه السلام | تأملات في قصة يونس عليه السلام",
+     "e": {
+      "t": "youtube",
+      "id": "FPEqf05jwiA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=FPEqf05jwiA"
+      }
+     ]
+    },
+    {
+     "id": "diverse-32",
+     "n": 32,
+     "title": "إني عبدك",
+     "e": {
+      "t": "youtube",
+      "id": "H-Sqw_HV6eQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=H-Sqw_HV6eQ"
+      }
+     ]
+    },
+    {
+     "id": "diverse-33",
+     "n": 33,
+     "title": "قصة هدهد | تأملات في سورة النمل",
+     "e": {
+      "t": "youtube",
+      "id": "QsKW1ZujrSM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=QsKW1ZujrSM"
+      }
+     ]
+    },
+    {
+     "id": "diverse-34",
+     "n": 34,
+     "title": "أعظم آية | تأملات في آية الكرسي",
+     "e": {
+      "t": "youtube",
+      "id": "LESo_X3j5II"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=LESo_X3j5II"
+      }
+     ]
+    },
+    {
+     "id": "diverse-35",
+     "n": 35,
+     "title": "الشكر",
+     "e": {
+      "t": "youtube",
+      "id": "MX_GajAmDBk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=MX_GajAmDBk"
+      }
+     ]
+    },
+    {
+     "id": "diverse-36",
+     "n": 36,
+     "title": "أصحاب السبت",
+     "e": {
+      "t": "youtube",
+      "id": "9RaJ8Ln-IQQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=9RaJ8Ln-IQQ"
+      }
+     ]
+    },
+    {
+     "id": "diverse-37",
+     "n": 37,
+     "title": "دين ودنيا | تأملات في سورة الحديد",
+     "e": {
+      "t": "youtube",
+      "id": "nXyyaUk68ZY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=nXyyaUk68ZY"
+      }
+     ]
+    },
+    {
+     "id": "diverse-38",
+     "n": 38,
+     "title": "الرجاء",
+     "e": {
+      "t": "youtube",
+      "id": "HeQwk6yWdLk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=HeQwk6yWdLk"
+      }
+     ]
+    },
+    {
+     "id": "diverse-39",
+     "n": 39,
+     "title": "الخوف",
+     "e": {
+      "t": "youtube",
+      "id": "XvSLXF0qWOE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=XvSLXF0qWOE"
+      }
+     ]
+    },
+    {
+     "id": "diverse-40",
+     "n": 40,
+     "title": "غض البصر | الدرس الأول",
+     "e": {
+      "t": "youtube",
+      "id": "PmpfSBNnKAo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=PmpfSBNnKAo"
+      }
+     ]
+    },
+    {
+     "id": "diverse-41",
+     "n": 41,
+     "title": "غض البصر | الدرس الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "rsyja8usgKc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=rsyja8usgKc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-42",
+     "n": 42,
+     "title": "هدايات في التعامل مع الأحداث الجاريات · الحلقة ٤٢",
+     "e": {
+      "t": "youtube",
+      "id": "0Am0z1jts8s"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=0Am0z1jts8s"
+      }
+     ]
+    },
+    {
+     "id": "diverse-43",
+     "n": 43,
+     "title": "فلسفة الصوم",
+     "e": {
+      "t": "youtube",
+      "id": "uTj3yNF79YI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=uTj3yNF79YI"
+      }
+     ]
+    },
+    {
+     "id": "diverse-44",
+     "n": 44,
+     "title": "هدايات في التعامل مع الأحداث الجاريات · الحلقة ٤٤",
+     "e": {
+      "t": "youtube",
+      "id": "edwdfpXCPRE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=edwdfpXCPRE"
+      }
+     ]
+    },
+    {
+     "id": "diverse-45",
+     "n": 45,
+     "title": "يوم الفرقان | تأملات في سورة الأنفال",
+     "e": {
+      "t": "youtube",
+      "id": "glvxcaVe1o8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=glvxcaVe1o8"
+      }
+     ]
+    },
+    {
+     "id": "diverse-46",
+     "n": 46,
+     "title": "قليلها يكفي | دروس من الاعتكاف (١)",
+     "e": {
+      "t": "youtube",
+      "id": "t24ln6PCovc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=t24ln6PCovc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-47",
+     "n": 47,
+     "title": "أسرى المسرى | فقه التعامل مع الأحداث الجارية",
+     "e": {
+      "t": "youtube",
+      "id": "fY-nROCeXO4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=fY-nROCeXO4"
+      }
+     ]
+    },
+    {
+     "id": "diverse-48",
+     "n": 48,
+     "title": "ما بعد أُُحد | حمراء الأسد والرجيع وبئر معونة",
+     "e": {
+      "t": "youtube",
+      "id": "yOlw3IQqDLs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=yOlw3IQqDLs"
+      }
+     ]
+    },
+    {
+     "id": "diverse-49",
+     "n": 49,
+     "title": "انتحار | أسباب ووقاية",
+     "e": {
+      "t": "youtube",
+      "id": "1Qy4lxlUCVA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=1Qy4lxlUCVA"
+      }
+     ]
+    },
+    {
+     "id": "diverse-50",
+     "n": 50,
+     "title": "contrast effect تأثير التباين و علاج الاكتئاب",
+     "e": {
+      "t": "youtube",
+      "id": "u2JlLKYhgwQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=u2JlLKYhgwQ"
+      }
+     ]
+    },
+    {
+     "id": "diverse-51",
+     "n": 51,
+     "title": "تأثير التباين Contrast Effect الفيديو الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "gCFKCUKUEEc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=gCFKCUKUEEc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-52",
+     "n": 52,
+     "title": "بناء الكعبة | تأملات في آيات بناء البيت من سورة البقرة",
+     "e": {
+      "t": "youtube",
+      "id": "fzC6jVg9c0Q"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=fzC6jVg9c0Q"
+      }
+     ]
+    },
+    {
+     "id": "diverse-53",
+     "n": 53,
+     "title": "وأذن في الناس | تأملات في سورة الحج",
+     "e": {
+      "t": "youtube",
+      "id": "6fqgPp5Jl1A"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=6fqgPp5Jl1A"
+      }
+     ]
+    },
+    {
+     "id": "diverse-54",
+     "n": 54,
+     "title": "عشر ذي الحجة",
+     "e": {
+      "t": "youtube",
+      "id": "57p126d5w9k"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=57p126d5w9k"
+      }
+     ]
+    },
+    {
+     "id": "diverse-55",
+     "n": 55,
+     "title": "منزلة المحاسبة (الدرس الأول)",
+     "e": {
+      "t": "youtube",
+      "id": "tle7HHrKkPg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=tle7HHrKkPg"
+      }
+     ]
+    },
+    {
+     "id": "diverse-56",
+     "n": 56,
+     "title": "منزلة المحاسبة (الدرس الثاني)",
+     "e": {
+      "t": "youtube",
+      "id": "H6eSb1eQcTc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=H6eSb1eQcTc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-57",
+     "n": 57,
+     "title": "دروس من الحج",
+     "e": {
+      "t": "youtube",
+      "id": "GV_j50V-bGQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=GV_j50V-bGQ"
+      }
+     ]
+    },
+    {
+     "id": "diverse-58",
+     "n": 58,
+     "title": "سؤال المعنى",
+     "e": {
+      "t": "youtube",
+      "id": "dYZT9fWN3sI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=dYZT9fWN3sI"
+      }
+     ]
+    },
+    {
+     "id": "diverse-59",
+     "n": 59,
+     "title": "قباء | دروس من الهجرة",
+     "e": {
+      "t": "youtube",
+      "id": "UxPLEAJbv6E"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=UxPLEAJbv6E"
+      }
+     ]
+    },
+    {
+     "id": "diverse-60",
+     "n": 60,
+     "title": "كربلاء | نظرات في مقتل الحسين رضي الله عنه",
+     "e": {
+      "t": "youtube",
+      "id": "wH5JcbJ0AQw"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=wH5JcbJ0AQw"
+      }
+     ]
+    },
+    {
+     "id": "diverse-61",
+     "n": 61,
+     "title": "منزلة الإنابة",
+     "e": {
+      "t": "youtube",
+      "id": "gDeDk5270Uk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=gDeDk5270Uk"
+      }
+     ]
+    },
+    {
+     "id": "diverse-62",
+     "n": 62,
+     "title": "فتح المنان بشرح حديث النعمان",
+     "e": {
+      "t": "youtube",
+      "id": "HYHdDsu-p8c"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=HYHdDsu-p8c"
+      }
+     ]
+    },
+    {
+     "id": "diverse-63",
+     "n": 63,
+     "title": "روح وجسد",
+     "e": {
+      "t": "youtube",
+      "id": "_MhqB4y9llU"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=_MhqB4y9llU"
+      }
+     ]
+    },
+    {
+     "id": "diverse-64",
+     "n": 64,
+     "title": "رحم الله أبا ذر | أبو ذر الغفاري رضي الله عنه",
+     "e": {
+      "t": "youtube",
+      "id": "BgzGsaUsp1Y"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=BgzGsaUsp1Y"
+      }
+     ]
+    },
+    {
+     "id": "diverse-65",
+     "n": 65,
+     "title": "ألهاكم التكاثر",
+     "e": {
+      "t": "youtube",
+      "id": "Pq0iNJ4HVqc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Pq0iNJ4HVqc"
+      }
+     ]
+    },
+    {
+     "id": "diverse-66",
+     "n": 66,
+     "title": "بل هو خير لكم | حادثة الإفك | الدرس الأول",
+     "e": {
+      "t": "youtube",
+      "id": "2SRqTCd3UkY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=2SRqTCd3UkY"
+      }
+     ]
+    },
+    {
+     "id": "diverse-67",
+     "n": 67,
+     "title": "وتحسبونه هينا | حادثة الإفك | الدرس الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "8I319dwApPU"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=8I319dwApPU"
+      }
+     ]
+    },
+    {
+     "id": "diverse-68",
+     "n": 68,
+     "title": "أستخيرك | تأملات في دعاء الاستخارة",
+     "e": {
+      "t": "youtube",
+      "id": "sLy8yMk2qcE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=sLy8yMk2qcE"
+      }
+     ]
+    },
+    {
+     "id": "diverse-69",
+     "n": 69,
+     "title": "منزلة التفكر | الدرس الأول",
+     "e": {
+      "t": "youtube",
+      "id": "X35X4a2E1-M"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=X35X4a2E1-M"
+      }
+     ]
+    },
+    {
+     "id": "diverse-70",
+     "n": 70,
+     "title": "منزلة التفكر | الدرس الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "-uTVAQc_Exg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=-uTVAQc_Exg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sharh-kitab-manzumat-al-adab-new",
+   "title": "شرح كتاب \"منظومة الآداب للحجاوي\" (جديد)",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "https://t.me/Amgad_Samir_Sawtiat/223/521",
+   "lessons": [
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-1",
+     "n": 1,
+     "title": "المقدمة |شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "UaQWod-d4ts"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=UaQWod-d4ts"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-2",
+     "n": 2,
+     "title": "تتمة المقدمة | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "t85C9kGbInY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=t85C9kGbInY"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-3",
+     "n": 3,
+     "title": "صيانة الجوارح - آفات اللسان | شرح منظومة الآداب",
+     "e": {
+      "t": "youtube",
+      "id": "YGEF1if5cns"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=YGEF1if5cns"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-4",
+     "n": 4,
+     "title": "اللسان - النظر | شرح منظومة الآداب",
+     "e": {
+      "t": "youtube",
+      "id": "fiOO25TZzoI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=fiOO25TZzoI"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-5",
+     "n": 5,
+     "title": "البهتان والغيبة | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "QmP86rjuOLA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=QmP86rjuOLA"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-6",
+     "n": 6,
+     "title": "من النميمة إلى السخرية | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "ac81l311Wms"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=ac81l311Wms"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-7",
+     "n": 7,
+     "title": "من الكذب إلى نهاية آداب الجوارح | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "0ikJad6_Wes"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=0ikJad6_Wes"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-8",
+     "n": 8,
+     "title": "مقدمة في باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "Mw15DSREv74"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Mw15DSREv74"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-9",
+     "n": 9,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ٩",
+     "e": {
+      "t": "youtube",
+      "id": "vY4OE-34r4k"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=vY4OE-34r4k"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-10",
+     "n": 10,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ١٠",
+     "e": {
+      "t": "youtube",
+      "id": "b1gPTPMOheo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=b1gPTPMOheo"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-11",
+     "n": 11,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ١١",
+     "e": {
+      "t": "youtube",
+      "id": "yM8Sg8zTUl4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=yM8Sg8zTUl4"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-12",
+     "n": 12,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ١٢",
+     "e": {
+      "t": "youtube",
+      "id": "4IPrn-C1cLM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=4IPrn-C1cLM"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-13",
+     "n": 13,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ١٣",
+     "e": {
+      "t": "youtube",
+      "id": "evMjAdHmPYs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=evMjAdHmPYs"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-14",
+     "n": 14,
+     "title": "تابع باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي · الحلقة ١٤",
+     "e": {
+      "t": "youtube",
+      "id": "BTLGqY1Fiqg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=BTLGqY1Fiqg"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-15",
+     "n": 15,
+     "title": "تتمة باب آداب الأمر بالمعروف و النهي عن المنكر | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "WfbYv4MNygQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=WfbYv4MNygQ"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-16",
+     "n": 16,
+     "title": "باب آداب السلام واللقاء والإستئذان | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "zvoXwcKLGHY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=zvoXwcKLGHY"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-17",
+     "n": 17,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ١٧",
+     "e": {
+      "t": "youtube",
+      "id": "WfWGt7qihPE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=WfWGt7qihPE"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-18",
+     "n": 18,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ١٨",
+     "e": {
+      "t": "youtube",
+      "id": "pqwSIptYrDY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=pqwSIptYrDY"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-19",
+     "n": 19,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ١٩",
+     "e": {
+      "t": "youtube",
+      "id": "LgBq1X3uXUw"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=LgBq1X3uXUw"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-20",
+     "n": 20,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ٢٠",
+     "e": {
+      "t": "youtube",
+      "id": "G-wYFVO1OMs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=G-wYFVO1OMs"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-21",
+     "n": 21,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ٢١",
+     "e": {
+      "t": "youtube",
+      "id": "6KfA2UelBeY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=6KfA2UelBeY"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-22",
+     "n": 22,
+     "title": "تابع باب آداب السلام و اللقاء و الإستئذان | شرح منظومة الآداب للحجاوي · الحلقة ٢٢",
+     "e": {
+      "t": "youtube",
+      "id": "M0MP9iuHkGE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=M0MP9iuHkGE"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-23",
+     "n": 23,
+     "title": "باب صلة الأرحام و بر الوالدين | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "7gefpNOZ4rM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=7gefpNOZ4rM"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-24",
+     "n": 24,
+     "title": "باب آداب الحمام | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "tAO5-CgkStc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=tAO5-CgkStc"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-25",
+     "n": 25,
+     "title": "باب آداب عامة | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "TIXgQgjPI0c"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=TIXgQgjPI0c"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-26",
+     "n": 26,
+     "title": "باب آداب الطبابة | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "CS4HJBDkydc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=CS4HJBDkydc"
+      }
+     ]
+    },
+    {
+     "id": "sharh-kitab-manzumat-al-adab-new-27",
+     "n": 27,
+     "title": "تتمة باب آداب الطبابة | شرح منظومة الآداب للحجاوي",
+     "e": {
+      "t": "youtube",
+      "id": "Nw8jMJjcSJI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Nw8jMJjcSJI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rub-al-muhlikat-new",
+   "title": "سلسلة قراءة ربع المهلكات من كتاب \"مختصر منهاج القاصدين\" (جديد)",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "https://t.me/amgad_samir_sounds/507",
+   "lessons": [
+    {
+     "id": "rub-al-muhlikat-new-1",
+     "n": 1,
+     "title": "المقدمة | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "jid5Uf16wXg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=jid5Uf16wXg"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-2",
+     "n": 2,
+     "title": "تابع المقدمة | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "S-NJn_GCR0Y"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=S-NJn_GCR0Y"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-3",
+     "n": 3,
+     "title": "كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "46vNj02aZBM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=46vNj02aZBM"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-4",
+     "n": 4,
+     "title": "تابع كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ٤",
+     "e": {
+      "t": "youtube",
+      "id": "COk3OjzM4ds"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=COk3OjzM4ds"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-5",
+     "n": 5,
+     "title": "تابع كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ٥",
+     "e": {
+      "t": "youtube",
+      "id": "aJupwKX9wIA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=aJupwKX9wIA"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-6",
+     "n": 6,
+     "title": "تابع كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ٦",
+     "e": {
+      "t": "youtube",
+      "id": "ZVEt8dJpqto"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=ZVEt8dJpqto"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-7",
+     "n": 7,
+     "title": "تابع كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ٧",
+     "e": {
+      "t": "youtube",
+      "id": "UF5QBKB0B3w"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=UF5QBKB0B3w"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-8",
+     "n": 8,
+     "title": "تابع كتاب رياضة النفس | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ٨",
+     "e": {
+      "t": "youtube",
+      "id": "CPOiDt3tlhg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=CPOiDt3tlhg"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-9",
+     "n": 9,
+     "title": "كتاب كسر الشهوتين: شهوة البطن، وشهوة الفرج | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "waqb_2X0_AE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=waqb_2X0_AE"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-10",
+     "n": 10,
+     "title": "كتاب آفات اللسان | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "g0Ws1mAheBI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=g0Ws1mAheBI"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-11",
+     "n": 11,
+     "title": "تابع كتاب آفات اللسان | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١١",
+     "e": {
+      "t": "youtube",
+      "id": "tsukLcOc6Ko"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=tsukLcOc6Ko"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-12",
+     "n": 12,
+     "title": "تابع كتاب آفات اللسان | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١٢",
+     "e": {
+      "t": "youtube",
+      "id": "R6Al9oPECiM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=R6Al9oPECiM"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-13",
+     "n": 13,
+     "title": "تابع كتاب آفات اللسان | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١٣",
+     "e": {
+      "t": "youtube",
+      "id": "1iiRbYaaeTQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=1iiRbYaaeTQ"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-14",
+     "n": 14,
+     "title": "تابع كتاب آفات اللسان | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١٤",
+     "e": {
+      "t": "youtube",
+      "id": "wpZ-5Nsl6T0"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=wpZ-5Nsl6T0"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-15",
+     "n": 15,
+     "title": "كتاب ذم الغضب | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "xXSn_5L0DTo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=xXSn_5L0DTo"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-16",
+     "n": 16,
+     "title": "تابع كتاب ذم الغضب | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١٦",
+     "e": {
+      "t": "youtube",
+      "id": "FSsDWn_x_yI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=FSsDWn_x_yI"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-17",
+     "n": 17,
+     "title": "تابع كتاب ذم الغضب | \"ربع المهلكات\" مختصر منهاج القاصدين · الحلقة ١٧",
+     "e": {
+      "t": "youtube",
+      "id": "WvaLM5unIUo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=WvaLM5unIUo"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-18",
+     "n": 18,
+     "title": "تتمة كتاب ذم الغضب | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "78EdF7bKN-4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=78EdF7bKN-4"
+      }
+     ]
+    },
+    {
+     "id": "rub-al-muhlikat-new-19",
+     "n": 19,
+     "title": "كتاب ذم الحقد و الحسد | \"ربع المهلكات\" مختصر منهاج القاصدين",
+     "e": {
+      "t": "youtube",
+      "id": "s5OEYQCa7qQ"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=s5OEYQCa7qQ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qabasat-noor",
+   "title": "قَبَسَاتُ نور - وقفات مع سورة النور",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "",
+   "lessons": [
+    {
+     "id": "qabasat-noor-8",
+     "n": 8,
+     "title": "إدمان الإباحية - قَبَسَات نور",
+     "e": {
+      "t": "youtube",
+      "id": "stHkwp0bGAk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=stHkwp0bGAk"
+      }
+     ]
+    },
+    {
+     "id": "qabasat-noor-9",
+     "n": 9,
+     "title": "\"ٱللَّهُ نُورُ ٱلسَّمَـٰوَ ⁠تِ وَٱلۡأَرۡضِۚ\" - قَبَسَات نور",
+     "e": {
+      "t": "youtube",
+      "id": "qwgMn5inyq4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=qwgMn5inyq4"
+      }
+     ]
+    },
+    {
+     "id": "qabasat-noor-10",
+     "n": 10,
+     "title": "مؤمن VS كافر - قَبَسَات نور",
+     "e": {
+      "t": "youtube",
+      "id": "jQF4Zl7v0Sk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=jQF4Zl7v0Sk"
+      }
+     ]
+    },
+    {
+     "id": "qabasat-noor-11",
+     "n": 11,
+     "title": "قَبَسَات نور - عودٌ على بدء",
+     "e": {
+      "t": "youtube",
+      "id": "kGoxYEnPUAg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=kGoxYEnPUAg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hissa-deen",
+   "title": "سلسلة حصة دين",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "",
+   "lessons": [
+    {
+     "id": "hissa-deen-2",
+     "n": 2,
+     "title": "أنت هنا ليه؟ - حصة دين",
+     "e": {
+      "t": "youtube",
+      "id": "tSmPjjDneWg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/tSmPjjDneWg"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    }
+   ]
+  },
+  {
+   "id": "qawaid-al-sayr-ila-allah",
+   "title": "سلسلة قواعد السير إلى الله",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "",
+   "lessons": [
+    {
+     "id": "qawaid-al-sayr-ila-allah-1",
+     "n": 1,
+     "title": "أهمية القلب - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "ewxIMWfDqW8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/ewxIMWfDqW8"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    },
+    {
+     "id": "qawaid-al-sayr-ila-allah-2",
+     "n": 2,
+     "title": "لن ينجي أحداً عمله - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "8GK_9T56Vhk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/8GK_9T56Vhk"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    },
+    {
+     "id": "qawaid-al-sayr-ila-allah-7",
+     "n": 7,
+     "title": "لكل امرئ ما نوى - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "1xfMFrzl4R8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/1xfMFrzl4R8"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    },
+    {
+     "id": "qawaid-al-sayr-ila-allah-8",
+     "n": 8,
+     "title": "فهو رد - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "CnlBXTPQfMs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/CnlBXTPQfMs"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    },
+    {
+     "id": "qawaid-al-sayr-ila-allah-9",
+     "n": 9,
+     "title": "اتقوا الشبهات - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "JvYjvz1gduA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/JvYjvz1gduA"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    },
+    {
+     "id": "qawaid-al-sayr-ila-allah-10",
+     "n": 10,
+     "title": "العمل بالحديث الضعيف في فضائل الأعمال وفضل ليلة النصف من شعبان - قواعد السير إلى الله",
+     "e": {
+      "t": "youtube",
+      "id": "6lkFz8T--UA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/6lkFz8T--UA"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    }
+   ]
+  },
+  {
+   "id": "prepare-for-ramadan",
+   "title": "الاستعداد لرمضان",
+   "desc": "سلسلة الاستعداد لشهر رمضان المبارك",
+   "book": "",
+   "lessons": [
+    {
+     "id": "prepare-for-ramadan-1",
+     "n": 1,
+     "title": "الاستعداد لرمضان",
+     "e": {
+      "t": "youtube",
+      "id": "EvnGxEeOc5o"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=EvnGxEeOc5o"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-2",
+     "n": 2,
+     "title": "منزلة اليقظة",
+     "e": {
+      "t": "youtube",
+      "id": "nzQzzYdNI_g"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=nzQzzYdNI_g"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-3",
+     "n": 3,
+     "title": "شعبان اليقظة",
+     "e": {
+      "t": "youtube",
+      "id": "4OQ8oOsUiTs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=4OQ8oOsUiTs"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-4",
+     "n": 4,
+     "title": "رمضان الجوع",
+     "e": {
+      "t": "youtube",
+      "id": "8vStDmF-mgM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=8vStDmF-mgM"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-5",
+     "n": 5,
+     "title": "رمضان التعافي",
+     "e": {
+      "t": "youtube",
+      "id": "vBcvppXGz3Y"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=vBcvppXGz3Y"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-6",
+     "n": 6,
+     "title": "منزلة التوبة (١)",
+     "e": {
+      "t": "youtube",
+      "id": "aCFez-PtOKw"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=aCFez-PtOKw"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-7",
+     "n": 7,
+     "title": "منزلة التوبة (٢)",
+     "e": {
+      "t": "youtube",
+      "id": "Kt1Qor1jwZI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Kt1Qor1jwZI"
+      }
+     ]
+    },
+    {
+     "id": "prepare-for-ramadan-8",
+     "n": 8,
+     "title": "رمضان المغفرة | خطبة جمعة",
+     "e": {
+      "t": "youtube",
+      "id": "zcxgLgQM6YM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=zcxgLgQM6YM"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "taammulat-surat-alhujurat",
+   "title": "تأملات في سورة الحجرات",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "",
+   "lessons": [
+    {
+     "id": "taammulat-surat-alhujurat-1",
+     "n": 1,
+     "title": "\"لَا تُقَدِّمُوا۟ بَیۡنَ یَدَیِ ٱللَّهِ وَرَسُولِهِ\"",
+     "e": {
+      "t": "youtube",
+      "id": "3kD-Ekwb-lE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=3kD-Ekwb-lE"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-2",
+     "n": 2,
+     "title": "\"لَا تَرۡفَعُوۤا۟ أَصۡوَا⁠تَكُمۡ\"",
+     "e": {
+      "t": "youtube",
+      "id": "jT6FZcXzN1A"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=jT6FZcXzN1A"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-3",
+     "n": 3,
+     "title": "\"فَتَبَیَّنُوۤا۟\"",
+     "e": {
+      "t": "youtube",
+      "id": "arR9-OqjNGM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=arR9-OqjNGM"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-4",
+     "n": 4,
+     "title": "\"فِیكُمۡ رَسُولَ ٱللَّهِۚ\"",
+     "e": {
+      "t": "youtube",
+      "id": "yMdPFl0lKqs"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=yMdPFl0lKqs"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-5",
+     "n": 5,
+     "title": "الفردانية",
+     "e": {
+      "t": "youtube",
+      "id": "Cp9yTj3gito"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Cp9yTj3gito"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-6",
+     "n": 6,
+     "title": "فكرهتموه",
+     "e": {
+      "t": "youtube",
+      "id": "FrH1jC_0eoI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=FrH1jC_0eoI"
+      }
+     ]
+    },
+    {
+     "id": "taammulat-surat-alhujurat-7",
+     "n": 7,
+     "title": "بل الله يَمُن",
+     "e": {
+      "t": "youtube",
+      "id": "hWQX0aEggz8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=hWQX0aEggz8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "al-mahajja-fi-sayr-al-dalaja",
+   "title": "سلسلة قراءة كتاب \"المحجة في سير الدلجة\"",
+   "desc": "و إنها لَشِرعة السماء، غير نفسك تغير التاريخ",
+   "book": "https://t.me/Amgad_Samir_Sawtiat/622",
+   "lessons": [
+    {
+     "id": "al-mahajja-fi-sayr-al-dalaja-1",
+     "n": 1,
+     "title": "المحجة في سير الدلجة · الحلقة ١",
+     "e": {
+      "t": "youtube",
+      "id": "b1L_vN7v0Lc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://youtu.be/b1L_vN7v0Lc"
+      }
+     ],
+     "ytSource": "amgadsamir"
+    }
+   ]
+  },
+  {
+   "id": "ihdina",
+   "title": "اهدنا | تأملات في سورة الفاتحة",
+   "desc": "تأملات في سورة الفاتحة",
+   "book": "",
+   "lessons": [
+    {
+     "id": "ihdina-1",
+     "n": 1,
+     "title": "فاتحة الفاتحة | اهدنا | تأملات في سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "KB9__WJkSwY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=KB9__WJkSwY"
+      }
+     ]
+    },
+    {
+     "id": "ihdina-2",
+     "n": 2,
+     "title": "مقاصد الفاتحة | اهدنا | تدبر سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "dOQ6T7voZS0"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=dOQ6T7voZS0"
+      }
+     ]
+    },
+    {
+     "id": "ihdina-3",
+     "n": 3,
+     "title": "الشافية | اهدنا | تدبر سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "mKB1oGRH2HM"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=mKB1oGRH2HM"
+      }
+     ]
+    },
+    {
+     "id": "ihdina-4",
+     "n": 4,
+     "title": "الصلاة | اهدنا | تدبر سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "avh5JegXOKE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=avh5JegXOKE"
+      }
+     ]
+    },
+    {
+     "id": "ihdina-5",
+     "n": 5,
+     "title": "الأساس | اهدنا | تدبر سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "R6X8Ql2HiAk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=R6X8Ql2HiAk"
+      }
+     ]
+    },
+    {
+     "id": "ihdina-6",
+     "n": 6,
+     "title": "تدبر الفاتحة (الآيات من ١ إلى ٣) | اهدنا | تدبر سورة الفاتحة",
+     "e": {
+      "t": "youtube",
+      "id": "c-ATANwS30A"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=c-ATANwS30A"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kodwatek",
+   "title": "قدوتكِ",
+   "desc": "قدوتكِ",
+   "book": "",
+   "lessons": [
+    {
+     "id": "kodwatek-1",
+     "n": 1,
+     "title": "إني وضعتها أنثى | السيدة مريم | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "Fg4MJIorMlc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Fg4MJIorMlc"
+      }
+     ]
+    },
+    {
+     "id": "kodwatek-2",
+     "n": 2,
+     "title": "المحراب | السيدة مريم | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "-fxXjNmQKEg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=-fxXjNmQKEg"
+      }
+     ]
+    },
+    {
+     "id": "kodwatek-3",
+     "n": 3,
+     "title": "هو علي هين | السيدة مريم | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "5xUFG5MJZgE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=5xUFG5MJZgE"
+      }
+     ]
+    },
+    {
+     "id": "kodwatek-4",
+     "n": 4,
+     "title": "سيدة القصر | السيدة آسية | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "LfGJ_8zY4ew"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=LfGJ_8zY4ew"
+      }
+     ]
+    },
+    {
+     "id": "kodwatek-5",
+     "n": 5,
+     "title": "ربة البيت | خديجة رضي الله عنها | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "UHTRKCPRBiI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=UHTRKCPRBiI"
+      }
+     ]
+    },
+    {
+     "id": "kodwatek-6",
+     "n": 6,
+     "title": "أم أبيها | السيدة فاطمة | قدوتكِ",
+     "e": {
+      "t": "youtube",
+      "id": "s26wXYvKBw0"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=s26wXYvKBw0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "umma-new",
+   "title": "أمة (جديد)",
+   "desc": "محاضرات تتناول مفاهيم التحرر الفكري والنفسي",
+   "book": "",
+   "lessons": [
+    {
+     "id": "umma-new-1",
+     "n": 1,
+     "title": "بناء وعطاء | دورة أُمة",
+     "e": {
+      "t": "youtube",
+      "id": "0wgO5ginv2w"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=0wgO5ginv2w"
+      }
+     ]
+    },
+    {
+     "id": "umma-new-2",
+     "n": 2,
+     "title": "الناس ثلاثة | دورة أمة",
+     "e": {
+      "t": "youtube",
+      "id": "RKLrIVgVYZI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=RKLrIVgVYZI"
+      }
+     ]
+    },
+    {
+     "id": "umma-new-3",
+     "n": 3,
+     "title": "قلب سليم | دورة أمة",
+     "e": {
+      "t": "youtube",
+      "id": "Evy-GxK36O8"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=Evy-GxK36O8"
+      }
+     ]
+    },
+    {
+     "id": "umma-new-4",
+     "n": 4,
+     "title": "مدد | دورة أمة",
+     "e": {
+      "t": "youtube",
+      "id": "tQ_d49W8O1k"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=tQ_d49W8O1k"
+      }
+     ]
+    },
+    {
+     "id": "umma-new-5",
+     "n": 5,
+     "title": "هذه سبيلي | دورة أمة",
+     "e": {
+      "t": "youtube",
+      "id": "6_jVptNHKjY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=6_jVptNHKjY"
+      }
+     ]
+    },
+    {
+     "id": "umma-new-6",
+     "n": 6,
+     "title": "إلا ورعى الغنم | دورة أمة",
+     "e": {
+      "t": "youtube",
+      "id": "I7ECk5Zywg4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=I7ECk5Zywg4"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fahem-lazem-tathrar",
+   "title": "فاهم - لازم تتحرر",
+   "desc": "محاضرات تتناول مفاهيم التحرر الفكري والنفسي",
+   "book": "",
+   "lessons": [
+    {
+     "id": "fahem-lazem-tathrar-1",
+     "n": 1,
+     "title": "فاهم - لازم تتحرر - الجزء الأول",
+     "e": {
+      "t": "youtube",
+      "id": "agFMbV32JIc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=agFMbV32JIc"
+      }
+     ]
+    },
+    {
+     "id": "fahem-lazem-tathrar-2",
+     "n": 2,
+     "title": "فاهم - لازم تتحرر - الجزء الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "DdxrQV_bkkY"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=DdxrQV_bkkY"
+      }
+     ]
+    },
+    {
+     "id": "fahem-lazem-tathrar-3",
+     "n": 3,
+     "title": "فاهم - لازم تتحرر - الجزء الثالث",
+     "e": {
+      "t": "youtube",
+      "id": "f8croUJLd3Y"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=f8croUJLd3Y"
+      }
+     ]
+    },
+    {
+     "id": "fahem-lazem-tathrar-4",
+     "n": 4,
+     "title": "فاهم - لازم تتحرر - الجزء الرابع",
+     "e": {
+      "t": "youtube",
+      "id": "-W6ijtUgXiU"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=-W6ijtUgXiU"
+      }
+     ]
+    },
+    {
+     "id": "fahem-lazem-tathrar-5",
+     "n": 5,
+     "title": "فاهم - لازم تتحرر - الجزء الخامس",
+     "e": {
+      "t": "youtube",
+      "id": "f0AHyAhNulc"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=f0AHyAhNulc"
+      }
+     ]
+    },
+    {
+     "id": "fahem-lazem-tathrar-6",
+     "n": 6,
+     "title": "فاهم - لازم تتحرر من التحيزات العقلية - الجزء السادس",
+     "e": {
+      "t": "youtube",
+      "id": "zRvZtwTSM6Q"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=zRvZtwTSM6Q"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kitab-al-siyam",
+   "title": "شرح \"كتاب الصيام\" من كتاب \"هداية الراغب شرح عمدة الطالب\"",
+   "desc": "شرح \"كتاب الصيام\" من كتاب \"هداية الراغب شرح عمدة الطالب\"",
+   "book": "https://t.me/amgad_samir_sounds/498",
+   "lessons": [
+    {
+     "id": "kitab-al-siyam-1",
+     "n": 1,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ١",
+     "e": {
+      "t": "youtube",
+      "id": "yu6_F5-W5lA"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=yu6_F5-W5lA"
+      }
+     ]
+    },
+    {
+     "id": "kitab-al-siyam-2",
+     "n": 2,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ٢",
+     "e": {
+      "t": "youtube",
+      "id": "KWDVLjVS8Jk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=KWDVLjVS8Jk"
+      }
+     ]
+    },
+    {
+     "id": "kitab-al-siyam-3",
+     "n": 3,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ٣",
+     "e": {
+      "t": "youtube",
+      "id": "mfQPgT1cF9o"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=mfQPgT1cF9o"
+      }
+     ]
+    },
+    {
+     "id": "kitab-al-siyam-4",
+     "n": 4,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ٤",
+     "e": {
+      "t": "youtube",
+      "id": "nH9ZcQq4E_I"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=nH9ZcQq4E_I"
+      }
+     ]
+    },
+    {
+     "id": "kitab-al-siyam-5",
+     "n": 5,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ٥",
+     "e": {
+      "t": "youtube",
+      "id": "qwM3I6if7Jo"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=qwM3I6if7Jo"
+      }
+     ]
+    },
+    {
+     "id": "kitab-al-siyam-6",
+     "n": 6,
+     "title": "كتاب الصيام - هداية الراغب · الحلقة ٦",
+     "e": {
+      "t": "youtube",
+      "id": "di6w0_rnz4E"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=di6w0_rnz4E"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hadith-umm-zar",
+   "title": "حديث أم زرع",
+   "desc": "شرح وتفسير حديث أم زرع الشهير والدروس المستفادة منه",
+   "book": "",
+   "lessons": [
+    {
+     "id": "hadith-umm-zar-1",
+     "n": 1,
+     "title": "حديث أم زرع - الجزء الأول",
+     "e": {
+      "t": "youtube",
+      "id": "ArPIjbhgSZE"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=ArPIjbhgSZE"
+      }
+     ]
+    },
+    {
+     "id": "hadith-umm-zar-2",
+     "n": 2,
+     "title": "حديث أم زرع - الجزء الثاني",
+     "e": {
+      "t": "youtube",
+      "id": "YGLt22AgNW4"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=YGLt22AgNW4"
+      }
+     ]
+    },
+    {
+     "id": "hadith-umm-zar-3",
+     "n": 3,
+     "title": "حديث أم زرع - الجزء الثالث",
+     "e": {
+      "t": "youtube",
+      "id": "7zljutT8dCk"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=7zljutT8dCk"
+      }
+     ]
+    },
+    {
+     "id": "hadith-umm-zar-4",
+     "n": 4,
+     "title": "حديث أم زرع - الجزء الرابع",
+     "e": {
+      "t": "youtube",
+      "id": "o1_NkQxgTQg"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=o1_NkQxgTQg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tazawado-hajj-series",
+   "title": "وتزودوا | رفيقك إلى البيت العتيق\"",
+   "desc": "شرح \"كتاب الصيام\" من كتاب \"هداية الراغب شرح عمدة الطالب\"",
+   "book": "",
+   "lessons": [
+    {
+     "id": "tazawado-hajj-series-1",
+     "n": 1,
+     "title": "وتزودوا | رفيقك إلى البيت العتيق [الجزء الأول]",
+     "e": {
+      "t": "youtube",
+      "id": "nmSrAflXIYU"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=nmSrAflXIYU"
+      }
+     ]
+    },
+    {
+     "id": "tazawado-hajj-series-2",
+     "n": 2,
+     "title": "وتزودوا | رفيقك إلى البيت العتيق [الجزء الثاني]",
+     "e": {
+      "t": "youtube",
+      "id": "qssKHZhXkAI"
+     },
+     "s": [
+      {
+       "n": "يوتيوب",
+       "u": "https://www.youtube.com/watch?v=qssKHZhXkAI"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "program": {
+  "id": "prepare-for-ramadan-1448",
+  "title": "دورة الاستعداد لرمضان",
+  "subtitle": "ازرع في رجب، واسقِ في شعبان، واحصد في رمضان",
+  "cohort": "١٤٤٨ هـ",
+  "start": "2026-12-02",
+  "end": "2027-02-07",
+  "motto": {
+   "text": "شهر رجب شهر الزرع، وشهر شعبان شهر سقي الزرع، وشهر رمضان شهر حصاد الزرع",
+   "source": "أبو بكر البلخي، نقله ابن رجب في «لطائف المعارف»"
+  },
+  "phases": [
+   {
+    "key": "tamheed",
+    "title": "التمهيد · قبل رجب",
+    "tagline": "نعرف قيمة الأشهر الحُرم ونعزم على الرحلة",
+    "theme": "prepare"
+   },
+   {
+    "key": "rajab",
+    "title": "رجب · شهر الزرع",
+    "tagline": "نبذر الطاعات ونتعلّم فقه الصيام",
+    "theme": "plant"
+   },
+   {
+    "key": "shaban",
+    "title": "شعبان · شهر السقي",
+    "tagline": "نسقي الزرع بالدأب على العبادة والاستعداد",
+    "theme": "water"
+   },
+   {
+    "key": "ramadan",
+    "title": "رمضان · شهر الحصاد",
+    "tagline": "حصاد ما زرعناه",
+    "theme": "harvest"
+   }
+  ],
+  "weeks": [
+   {
+    "id": "tamheed",
+    "label": "الأسبوع التمهيدي",
+    "title": "الاستعداد لرمضان والأشهر الحُرم",
+    "phase": "tamheed",
+    "start": "2026-12-02",
+    "end": "2026-12-09",
+    "lessons": [
+     "prepare-for-ramadan-1",
+     "diverse-8"
+    ]
+   },
+   {
+    "id": "rajab-1",
+    "label": "الأسبوع ١",
+    "title": "كتاب الصيام (١) ومنزلة اليقظة",
+    "phase": "rajab",
+    "start": "2026-12-10",
+    "end": "2026-12-16",
+    "lessons": [
+     "kitab-al-siyam-1",
+     "prepare-for-ramadan-2"
+    ]
+   },
+   {
+    "id": "rajab-2",
+    "label": "الأسبوع ٢",
+    "title": "كتاب الصيام (٢)",
+    "phase": "rajab",
+    "start": "2026-12-17",
+    "end": "2026-12-23",
+    "lessons": [
+     "kitab-al-siyam-2"
+    ]
+   },
+   {
+    "id": "rajab-3",
+    "label": "الأسبوع ٣",
+    "title": "كتاب الصيام (٣) وفلسفة الصوم",
+    "phase": "rajab",
+    "start": "2026-12-24",
+    "end": "2026-12-30",
+    "lessons": [
+     "kitab-al-siyam-3",
+     "diverse-43"
+    ]
+   },
+   {
+    "id": "rajab-4",
+    "label": "الأسبوع ٤",
+    "title": "كتاب الصيام (٤) وشعبان اليقظة",
+    "phase": "rajab",
+    "start": "2026-12-31",
+    "end": "2027-01-08",
+    "lessons": [
+     "kitab-al-siyam-4",
+     "prepare-for-ramadan-3"
+    ]
+   },
+   {
+    "id": "shaban-1",
+    "label": "الأسبوع ٥",
+    "title": "كتاب الصيام (٥) ورمضان الجوع",
+    "phase": "shaban",
+    "start": "2027-01-09",
+    "end": "2027-01-15",
+    "lessons": [
+     "kitab-al-siyam-5",
+     "prepare-for-ramadan-4"
+    ]
+   },
+   {
+    "id": "shaban-2",
+    "label": "الأسبوع ٦",
+    "title": "كتاب الصيام (٦) ورمضان التعافي",
+    "phase": "shaban",
+    "start": "2027-01-16",
+    "end": "2027-01-22",
+    "lessons": [
+     "kitab-al-siyam-6",
+     "prepare-for-ramadan-5"
+    ]
+   },
+   {
+    "id": "shaban-3",
+    "label": "الأسبوع ٧",
+    "title": "منزلة التوبة (١) و(٢)",
+    "phase": "shaban",
+    "start": "2027-01-23",
+    "end": "2027-01-29",
+    "lessons": [
+     "prepare-for-ramadan-6",
+     "prepare-for-ramadan-7"
+    ]
+   },
+   {
+    "id": "shaban-4",
+    "label": "الأسبوع ٨",
+    "title": "رمضان بلا أفيال ووقفات مع سورة القدر",
+    "phase": "shaban",
+    "start": "2027-01-30",
+    "end": "2027-02-07",
+    "lessons": [
+     "diverse-6",
+     "diverse-11"
+    ]
+   }
+  ]
+ }
+}

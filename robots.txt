@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://ali-ahmed-eg.github.io/maktaba/sitemap.xml
